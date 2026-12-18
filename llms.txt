@@ -1,12 +1,13 @@
 # Particle-Number Error Cancellation
 
-> Exact universal dephasing cancellation in fixed-excitation sectors, with separate costs for independently signed blocks, coordinated real Pauli masks, and general CPTP correction channels.
+> Exact universal dephasing cancellation in fixed-excitation sectors, with separate costs for independently signed blocks, coordinated real Pauli masks, local product phases, and general CPTP correction channels.
 
 ## Scientific source
 - [Overview](README.md)
 - [Task and assumptions](science/01-model.md)
 - [Pauli-mask proofs](science/02-pauli-masks.md)
 - [General correction proofs](science/03-unrestricted-correction.md)
+- [Exact five-site local-phase optimum](science/05-local-phase-optimum.md)
 - [Physical scope](science/04-physical-meaning.md)
 - [Related work](references/RELATED_WORK.md)
 
@@ -16,5 +17,6 @@
 - [Thirty milestones](learning/milestones.md)
 - [Verification guide](verification/README.md)
 - [Executable checks](verification/run_all.py)
+- [Five-site exact symbolic checks](verification/verify_phase_optimum.py)
 
-The signed coefficient norm squared is a standard unbiased-estimator sampling budget, not an unrestricted sample-complexity lower bound or a device-performance claim. Exact finite spectral and one-particle results refer to homogeneous single-slice dephasing with ideal correction controls. Multi-slice and heterogeneous extensions are upper bounds.
+The signed coefficient norm squared is a standard unbiased-estimator sampling budget, not an unrestricted sample-complexity lower bound or a device-performance claim. Exact finite spectral, one-particle, and five-site two-excitation results refer to homogeneous single-slice dephasing with ideal correction controls. Multi-slice and heterogeneous extensions are upper bounds.

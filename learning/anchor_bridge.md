@@ -48,12 +48,23 @@ Watrous represents a map $`\Phi`$ by the unnormalized operator $`J(\Phi)=\sum_{x
 
 The [unrestricted-correction analysis](../science/03-unrestricted-correction.md) goes beyond that lower bound. Permutation symmetry of a homogeneous fixed-number sector makes the diagonal entries of the positive and negative spectral parts of $`Q`$ constant. Their suitable normalization gives actual Schur channels and closes the converse. The spectrum of the resulting subset-intersection matrix then yields explicit costs. The Choi and Schur criteria are textbook foundations; constructing this sector-specific attaining decomposition, and evaluating its eigenvalues and comparison with Pauli masks, belong to this project.
 
+## From real masks to a continuous phase torus
+
+Watrous §§1.2.1–1.2.2 (convexity and mixtures) and §4.1.1 (mixed-unitary channels) also support the intermediate control model. In the complete two-excitation sector on five sites, a local phase correction contributes the phase product at the occupied pair; permuting sites and conjugating the phases uniformly converts its action into two real coherence multipliers. They are determined by
+
+```math
+P=\left|\sum_j z_j\right|^2,\qquad
+Q=\left|\sum_{i<j}z_i z_j\right|^2,\qquad |z_j|=1.
+```
+
+Here $`Q`$ is a scalar symmetric moment, not the inverse-kernel matrix used in the preceding section. Real masks supply only three possible moment points, but local phases give a continuous feasible set. An affine real functional bounded by one on that whole set gives a lower bound on the signed weight norm. The [five-site theorem](../science/05-local-phase-optimum.md) derives a sharp bound via phase stationarity and proves it is saturated by three explicitly twirled phase patterns. Thus local phases strictly improve over real signs but still cannot attain the arbitrary-channel norm, for any homogeneous $`t>1`$ in this sector. Watrous supplies the channel and convexity framework, not this sharp five-phase inequality.
+
 ## What the learning route does not assume
 
 - The signed inverse is an estimator construction, not a physical deterministic channel that reverses dephasing.
 - The noise rates are supplied or calibrated. Neither the textbook nor the correction method promises free characterization of the device.
 - The sector condition does not diagnose dephasing through number measurements; no leakage postselection is part of the model.
 - A signed-norm bound controls the stated estimation scheme. It is not by itself a sample-complexity lower bound for every conceivable estimator.
-- The unrestricted-channel comparison prices signed norm, not the subsequent cost of compiling a general channel. Local Pauli masks require a different control interface.
+- The unrestricted-channel comparison prices signed norm, not the subsequent cost of compiling a general channel. Local Pauli masks and local unit-modulus phases require different control interfaces; neither should be equated with an arbitrary sector channel.
 
 Complete the [milestone map](milestones.md) to connect these foundations, the new construction and the exact scope of the result. See [physical meaning](../science/04-physical-meaning.md) for practical modeling and resource boundaries.
