@@ -1,5 +1,7 @@
 # Physical meaning, implementations, and resource boundaries
 
+The [five-site two-excitation optimum](05-local-phase-optimum.md) shows that the coincidence of local-phase and general-channel costs in the one-excitation example does not persist for every sector. For each nonzero homogeneous dephasing strength on five sites with two excitations, the local optimum is strictly between the unrestricted and real-mask costs. The attaining sampler selects one of three phase patterns, permutes its sites uniformly using shared randomness, and applies the chosen five local phases; no ancilla or entangling correction is needed.
+
 The main distinction is between the number of **available dephasing locations** and the number of locations that can attenuate a **single allowed coherence**. This distinction is physical: a system with $`m`$ sites and a fixed number $`k`$ of excitations may have coherences between configurations on distant sites, yet their two occupation strings differ in at most $`2k`$ positions. One coordinated signed ensemble can restore the expectations associated with all those coherences, using a common channel decomposition.
 
 ## 1. A number-conserving simulation

@@ -134,10 +134,10 @@ This is one project-intrinsic learning route. Its **12 background/preliminary mi
 
 ### M19 — A dual witness for Pauli-mask lower bounds
 - **Central question:** How can one prove that every signed mask law has substantial norm?
-- **Understanding target:** Explain why the signed expectation of any real witness bounded by one in absolute value is no larger in magnitude than the sum of absolute masses; connect the constraint moments to that witness.
+- **Understanding target:** Explain why the signed expectation of any real witness bounded by one in absolute value is no larger in magnitude than the sum of absolute masses; connect the constraint moments to that witness. Distinguish a witness checked on a finite sign grid from one proved bounded on an entire continuous phase torus.
 - **Dependencies and story role:** M10, M13, M16; turns upper-bound construction into a sharpness question.
 - **Conceptual connection:** Provides a lower bound on the restricted universal inverse norm, not on every sampling strategy.
-- **Sources:** [Pauli masks](../science/02-pauli-masks.md).
+- **Sources:** [Pauli masks](../science/02-pauli-masks.md), [five-site theorem](../science/05-local-phase-optimum.md).
 
 ### M20 — Asymptotically sharp cost at fixed particle number
 - **Central question:** Why does a Chebyshev polynomial of the mean mask sign recover the same constant in the large-system limit?
@@ -190,10 +190,10 @@ This is one project-intrinsic learning route. Its **12 background/preliminary mi
 
 ### M27 — Physically interpreting the difference between control models
 - **Central question:** When do real Pauli masks lose optimality, and what additional operations can improve them?
-- **Understanding target:** Compare the even/odd finite one-particle optima, the one-particle Fourier-phase realization, and the strict asymptotic norm gap for fixed $`k\geq2`$ between real-mask and arbitrary-channel models.
+- **Understanding target:** Compare the even/odd finite one-particle optima, the one-particle Fourier-phase realization, and the strict asymptotic norm gap for fixed $`k\geq2`$ between real-mask and arbitrary-channel models. For five sites with two excitations, explain how twirling leaves just two real phase moments, why the sharp continuous-phase witness and three matching orbit weights prove an exact intermediate norm, and why the three costs are strictly ordered for every $`t>1`$.
 - **Dependencies and story role:** M16, M20–M21, M23–M26; integrates both exact and asymptotic resource comparisons.
-- **Conceptual connection:** Better signed norm does not imply a lower implementation cost for a general CPTP correction; the one-particle phase example has its own cheap realization.
-- **Sources:** [Pauli masks](../science/02-pauli-masks.md), [unrestricted correction](../science/03-unrestricted-correction.md), [physical meaning](../science/04-physical-meaning.md).
+- **Conceptual connection:** Better signed norm does not imply a lower implementation cost for a general CPTP correction; the one-particle phase example and the five-site three-orbit sampler each have a local realization but need not attain the same general-channel benchmark.
+- **Sources:** [Pauli masks](../science/02-pauli-masks.md), [unrestricted correction](../science/03-unrestricted-correction.md), [physical meaning](../science/04-physical-meaning.md), [five-site theorem](../science/05-local-phase-optimum.md).
 
 ### M28 — Number-conserving circuits and spacetime paths
 - **Central question:** How can the sector mechanism apply across multiple noise slices of a number-conserving circuit?
@@ -211,7 +211,7 @@ This is one project-intrinsic learning route. Its **12 background/preliminary mi
 
 ### M30 — The integrated research story
 - **Central question:** What does particle-number error cancellation establish, and what remains outside its guarantees?
-- **Understanding target:** Reconstruct the full argument: bounded sector moments, shared-bias mask construction and estimator, restricted lower bounds, exact unrestricted inverse norm, finite and limiting comparisons, and the role of calibrated noise and conservation promises. Identify independent-block control, full-register cancellation, and arbitrary-channel control as distinct comparison models.
+- **Understanding target:** Reconstruct the full argument: bounded sector moments, shared-bias mask construction and estimator, restricted lower bounds, exact unrestricted inverse norm, finite and limiting comparisons, the sharp five-site continuous-phase dual and its saturating law, and the role of calibrated noise and conservation promises. Identify independent-block control, full-register cancellation, coordinated real masks, local complex phases, and arbitrary-channel control as distinct comparison models. Explain the exact three-way separation at five sites and why the general finite-width local-phase optimum remains open.
 - **Dependencies and story role:** M13–M29 and the background synthesis; combines the local proof components into the project's overall scientific contribution.
 - **Conceptual connection:** The new capability is universal correction under a symmetry promise, with explicit achievable signed-norm laws and control-dependent limits. It is not deterministic physical noise reversal or a proof of universal hardware or sample advantage.
-- **Sources:** [model](../science/01-model.md), [Pauli masks](../science/02-pauli-masks.md), [unrestricted correction](../science/03-unrestricted-correction.md), [physical meaning](../science/04-physical-meaning.md).
+- **Sources:** [model](../science/01-model.md), [Pauli masks](../science/02-pauli-masks.md), [unrestricted correction](../science/03-unrestricted-correction.md), [physical meaning](../science/04-physical-meaning.md), [five-site theorem](../science/05-local-phase-optimum.md).

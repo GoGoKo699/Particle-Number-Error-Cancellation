@@ -1,5 +1,7 @@
 # Exact optimum with unrestricted correction channels
 
+The [exact five-site theorem](05-local-phase-optimum.md) specializes this unrestricted spectrum to two excitations and compares it with the strictly larger optimum over local product phases.
+
 This section separates the cost of the inverse noise map from the cost imposed by restricting the available corrections to real Pauli masks. In the unrestricted comparison, each correction may be any ideal completely positive, trace-preserving (CPTP) channel on the fixed-particle-number sector. A physical realization can use an auxiliary system and discard it. There is no postselection, free noise inversion, or access to the noise environment. The cost optimized here is the sum of absolute real quasiprobability coefficients, not the gate count of these general channels.
 
 ## Inverse on the sector

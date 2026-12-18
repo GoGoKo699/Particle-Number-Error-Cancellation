@@ -1,5 +1,7 @@
 # Exact costs for coordinated Pauli masks
 
+For the exact finite five-site, two-excitation real-mask optimum and its strict separation from arbitrary local phases, see [the five-site theorem](05-local-phase-optimum.md). The general mask results and interpolation below are unchanged.
+
 ## The one-excitation sector: exact finite-size optimum
 
 Assume identical rates, write $`t=e^{2\lambda}\geq1`$, and take $`k=1`$, $`m\geq2`$. All and only the nontrivial correction constraints are the pair moments

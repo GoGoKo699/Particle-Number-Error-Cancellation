@@ -18,15 +18,20 @@ The tests are deterministic. The development run used Python 3.12.16, NumPy 2.3.
 | Johnson spectrum | Direct diagonalization of homogeneous inverse Schur kernels on 2–9 sites for excitation numbers up to three. Compares eigenvalues and multiplicities with both summation forms of the Johnson formula. |
 | Jordan channels | Checks positive semidefinite Schur kernels and unit diagonals, explicit Choi partial traces on small cases, reference-extended cancellation, and the one-particle Fourier-ramp implementation. |
 | Fixed-particle asymptotics | Evaluates the spectral formula through 10,000 sites at fixed excitation numbers up to four, and checks the finite Hamming-class polynomial witness against its collision bound and the compressed LP. |
+| Five-site local-phase theorem (symbolic) | Checks the real-mask and unrestricted exact costs, rational root-of-unity benchmark, symmetric moment representation, phase multiplicity formulas, sharp continuous dual contacts and exact attaining weights for every homogeneous inverse factor. |
 | Interacting multi-slice example | Two distinct noncommuting number-conserving Hamiltonians with XY exchange and density-density interactions. Five sites, two excitations, a two-dimensional reference system, heterogeneous dephasing, and all 1,024 spacetime masks. Checks direct signed reconstruction against the ideal coherent output. |
 
-The latest development run passed **2,126 explicit assertions in eight suites**. Numerical tolerances are in the script; the signed LP feasibility and objective checks are numerical, while the rational pair checks are exact.
+The eight original numerical and rational suites passed **2,126 explicit assertions**. The entry point also executes `verification/verify_phase_optimum.py`, which checks exact symbolic identities, including the cubic and quartic factorization, rational phase benchmarks, all-phase dual contacts and primal costs. Numerical tolerances are in the script; the signed LP feasibility and objective checks are numerical, while the rational pair checks are exact.
 
 ## Example results
 
 For the interacting two-slice circuit, the largest absolute entrywise reconstruction error using the shared even-sector interpolation was approximately 1.11e-16. The latent norm bound of this joint construction was approximately 27.2542; separately correcting the two slices gave a smaller product bound of approximately 8.7082 and also recovered the ideal state. This example illustrates validity of the spacetime construction, not its optimality or superiority to separate-slice correction.
 
 For 100 sites in the one-excitation sector with per-site inverse factor `exp(0.1)`, the exact Pauli signed norm is approximately 1.43838, giving a standard bounded-estimator variance budget of approximately 2.06893, versus approximately 4.85165e8 for independent full-site cancellation. These are signed-estimator budget comparisons, not measured wall-clock speedups or lower bounds for all possible estimators.
+
+### Exact five-site two-excitation check
+
+For homogeneous inverse factor `t=5/4`, the unrestricted, optimal local-phase and real-mask norms are respectively `457/160`, `2.9800861017691428...` and `6143/2048`. The root-of-unity construction of cost `52013/17408` is feasible but its interpolating witness fails on the continuous phase set. The symbolic checks also verify the general-strength expressions; numerical root isolation is used only for decimal reporting. Run the symbolic check separately with `python verification/verify_phase_optimum.py`.
 
 ## Evidence boundary
 
