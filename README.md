@@ -32,7 +32,7 @@ The unrestricted correction cost is exactly
 
 where the indices run over the occupation strings of weight $`k`$ and $`\|Q\|_1`$ is the matrix trace norm. We derive its finite Johnson-scheme spectrum and a two-branch CPTP realization by the spectral positive and negative parts. For $`k=1`$ it equals $`2b-1`$: complex local phase ramps strictly outperform real masks for odd $`m`$ and nonzero dephasing. For every fixed $`k\geq2`$ and $`t>1`$, the unrestricted asymptotic norm is strictly smaller than the real-mask limit.
 
-For example, at $`m=100,\ k=1,\ \lambda=0.05`$, summing independent inverse coefficients gives a squared norm of about $`4.85\times10^8`$, whereas the exact coordinated real-mask squared norm is about $`2.069`$. This compares signed estimator budgets in a calibrated model, not measured hardware performance or the best possible estimator for a given observable.
+For example, at $`m=100,\ k=1,\ \lambda=0.05`$, the absolute sum of independent inverse coefficients gives a squared norm of about $`4.85\times10^8`$, whereas the exact coordinated real-mask squared norm is about $`2.069`$. This compares signed estimator budgets in a calibrated model, not measured hardware performance or the best possible estimator for a given observable.
 
 ## Read the science
 
@@ -61,6 +61,6 @@ The suite checks finite moment constraints, primal-dual optimization, exact rati
 
 The exact cost comparisons assume a single calibrated independent-dephasing slice with ideal allowed corrections and a preserved sector. Extension to heterogeneous rates and multiple number-preserving slices gives constructive upper bounds, not an optimal multi-slice theorem. General CPTP branches need not be cheap to synthesize. Efficient synthesis at higher particle number, finite-width real-mask optima beyond one excitation, robustness to correlated noise and leakage, and fair end-to-end comparisons are open directions here.
 
-## Purpose
+## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

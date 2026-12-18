@@ -7,8 +7,8 @@ The main distinction is between the number of **available dephasing locations** 
 Let $`n_i=(I-Z_i)/2`$ be the occupation operator, and consider a simulation with ideal number-preserving gates, for example slices of evolution under
 
 ```math
-H=\sum_{i<j}J_{ij}(X_iX_j+Y_iY_j)
-  +\sum_i v_i n_i+\sum_{i<j}V_{ij}n_i n_j.
+H=\sum_{i\lt j}J_{ij}(X_iX_j+Y_iY_j)
+  +\sum_i v_i n_i+\sum_{i\lt j}V_{ij}n_i n_j.
 ```
 
 Take the coefficients real. The exchange terms preserve the total occupation $`N=\sum_i n_i`$, as do the diagonal terms. A circuit can implement each exchange pair as a number-preserving two-site gate and separate the evolution into exchange and diagonal layers. The theorem applies to a calibrated dephasing slice at a boundary where the ideal operations preserve the fixed sector $`N=k`$. It does **not** identify the noise within an arbitrary native compilation of this simulation with the boundary noise.
