@@ -59,7 +59,7 @@ The first two have positive signed weights; the last has negative weight. At $`t
 Twirl each correction over all coordinate permutations and complex conjugation. The inverse is invariant under that twirl. A convex average of allowable corrections remains implementable with shared randomness and does not increase the cost. Let
 
 ```math
-A=e_1(z)=\sum_jz_j,\qquad B=e_2(z)=\sum_{i<j}z_i z_j,
+A=e_1(z)=\sum_jz_j,\qquad B=e_2(z)=\sum_{i\lt j}z_i z_j,
 \qquad P=|A|^2,\ Q=|B|^2.
 ```
 
@@ -73,8 +73,12 @@ a=\frac{P-5}{20},\qquad Q=10+60a+30b,
 Indeed, in $`|A|^2`$ there are five diagonal terms and twenty ordered off-diagonal terms. In $`|B|^2`$ there are ten diagonal terms, sixty ordered terms corresponding to intersecting distinct two-subsets, and thirty ordered terms for disjoint two-subsets. Permutation averages assign equal means within those classes; conjugation makes the means real. Thus the exact signed moment constraints are
 
 ```math
-\sum_j w_j=1,\qquad \sum_j w_jP_j=P_t=5+20r=25+20\eta,
-\qquad \sum_j w_jQ_j=Q_t=10+60r+30r^2=100+120\eta+30\eta^2.
+\begin{aligned}
+\sum_j w_j&=1,\\
+\sum_j w_jP_j&=P_t=5+20r=25+20\eta,\\
+\sum_j w_jQ_j&=Q_t=10+60r+30r^2\\
+&=100+120\eta+30\eta^2.
+\end{aligned}
 ```
 
 These constraints match *every* matrix unit. Tensoring the resulting map identity with the identity on any reference preserves it for all joint inputs.

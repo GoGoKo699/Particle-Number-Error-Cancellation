@@ -54,7 +54,7 @@ Watrous §§1.2.1–1.2.2 (convexity and mixtures) and §4.1.1 (mixed-unitary ch
 
 ```math
 P=\left|\sum_j z_j\right|^2,\qquad
-Q=\left|\sum_{i<j}z_i z_j\right|^2,\qquad |z_j|=1.
+Q=\left|\sum_{i\lt j}z_i z_j\right|^2,\qquad |z_j|=1.
 ```
 
 Here $`Q`$ is a scalar symmetric moment, not the inverse-kernel matrix used in the preceding section. Real masks supply only three possible moment points, but local phases give a continuous feasible set. An affine real functional bounded by one on that whole set gives a lower bound on the signed weight norm. The [five-site theorem](../science/05-local-phase-optimum.md) derives a sharp bound via phase stationarity and proves it is saturated by three explicitly twirled phase patterns. Thus local phases strictly improve over real signs but still cannot attain the arbitrary-channel norm, for any homogeneous $`t>1`$ in this sector. Watrous supplies the channel and convexity framework, not this sharp five-phase inequality.
